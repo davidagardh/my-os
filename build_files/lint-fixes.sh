@@ -2,11 +2,8 @@
 
 set -ouex pipefail
 
-rm -rf /var/lib/ipsec /var/lib/iscsi
-# libreswan's own libreswan.conf covers /run/pluto and /var/lib/ipsec/nss
-cat << EOF > /usr/lib/tmpfiles.d/libreswan-var.conf
-d /var/lib/ipsec 0700 root root - -
-EOF
+rm -rf /var/lib/iscsi
+
 rm -rf /var/roothome/
 rm -rf /var/lib/rpm-state/ /var/lib/dnf/
 
