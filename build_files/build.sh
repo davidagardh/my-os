@@ -30,6 +30,7 @@ dnf5 install -y \
 	tmux \
 	vim \
 	virt-manager \
+	ydotool \
 	zoxide
 
 dnf5 remove -y toolbox
